@@ -1,6 +1,6 @@
 cask "lattices" do
-  version "0.15.2"
-  sha256 "3412ed49ccf6b53c8330fe70e6236c2fb84e9d2bc4a5f10ca347bed24da9fd44"
+  version "0.16.0"
+  sha256 "f12676709d02e6ce0076ce1faa3fa04b51307bdf13ff3599a29617932cff1f43"
 
   url "https://github.com/lattices-dev/lattices/releases/download/v#{version}/Lattices.dmg"
   name "Lattices"
