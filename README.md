@@ -53,11 +53,11 @@ brew trust arach/tap
 brew install --cask openscout
 ```
 
-Requires Apple silicon and macOS Tahoe or later. This cask installs the native
-OpenScout app; install the Scout CLI and local broker separately with
+Requires Apple silicon and macOS Ventura (13) or later. This cask installs the
+Scout Desktop app; install the Scout CLI and local broker separately with
 `bun add -g @openscout/scout`.
 
-Source: [oscout/scout](https://github.com/oscout/scout) ·
+Source: [openscout-app/scout](https://github.com/openscout-app/scout) ·
 Homepage: [openscout.app](https://openscout.app)
 
 ## Blink
