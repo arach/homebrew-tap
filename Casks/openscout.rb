@@ -1,6 +1,6 @@
 cask "openscout" do
-  version "0.10.0"
-  sha256 "9b436797ef428cab4e97377eeda034606df4a5bbe24ad54d879f84f82285245e"
+  version "0.10.1"
+  sha256 "9f9bf08a8f25a94b049d28013d898ec02bfc0074567783be23b2c03a42f82858"
 
   url "https://github.com/openscout-app/scout/releases/download/v#{version}/Scout-#{version}-arm64.dmg"
   name "Scout"
